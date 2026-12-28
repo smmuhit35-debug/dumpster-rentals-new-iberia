@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://smmuhit35-debug.github.io/dumpster-rentals-new-iberia/sitemap.xml
